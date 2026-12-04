@@ -1,0 +1,366 @@
+{
+  "level": "B2",
+  "title": "Example schema only – do not publish unchanged",
+  "paragraphs": [
+    [
+      [
+        "Digital tools have transformed the way",
+        "Công cụ số đã thay đổi cách"
+      ],
+      [
+        "students access information, communicate with teachers and complete assignments.",
+        "học sinh tiếp cận thông tin, giao tiếp với giáo viên và hoàn thành bài tập."
+      ],
+      [
+        "A learner with an internet connection",
+        "Người học có kết nối internet"
+      ],
+      [
+        "can now explore a wide range of educational materials",
+        "nay có thể khám phá nhiều tài liệu giáo dục"
+      ],
+      [
+        "that were previously difficult to obtain outside a well-equipped library.",
+        "vốn khó tiếp cận ngoài một thư viện đầy đủ trang thiết bị."
+      ],
+      [
+        "Online platforms offer flexibility and personalised learning opportunities.",
+        "Nền tảng trực tuyến mang lại sự linh hoạt và cơ hội học cá nhân hóa."
+      ],
+      [
+        "Students who need additional practice can repeat an explanation, adjust the speed of a recording or complete exercises that respond to their individual strengths and weaknesses.",
+        "Học sinh cần luyện thêm có thể xem lại giải thích, điều chỉnh tốc độ bản ghi hoặc làm bài tập phù hợp với điểm mạnh và điểm yếu của mình."
+      ]
+    ],
+    [
+      [
+        "Technology can also make collaboration easier, particularly when learners are unable to attend the same classroom.",
+        "Công nghệ cũng có thể giúp hợp tác dễ hơn, nhất là khi người học không thể đến cùng lớp."
+      ],
+      [
+        "Shared documents and discussion spaces allow participants to exchange ideas, provide feedback and work on projects from different locations.",
+        "Tài liệu chung và không gian thảo luận cho phép trao đổi ý tưởng, góp ý và làm dự án từ nhiều địa điểm."
+      ],
+      [
+        "Nevertheless, excessive reliance on digital resources may undermine independent thinking.",
+        "Tuy vậy, phụ thuộc quá mức vào tài nguyên số có thể làm suy yếu tư duy độc lập."
+      ],
+      [
+        "If students immediately search for an answer whenever they face a challenging question, they may miss opportunities to develop their own reasoning and problem-solving abilities.",
+        "Nếu học sinh lập tức tìm đáp án mỗi khi gặp câu hỏi khó, họ có thể bỏ lỡ cơ hội phát triển khả năng suy luận và giải quyết vấn đề."
+      ]
+    ],
+    [
+      [
+        "Another concern is that access to technology is not equally distributed.",
+        "Một mối lo khác là khả năng tiếp cận công nghệ không được phân bố đồng đều."
+      ],
+      [
+        "Some learners have reliable devices and quiet study spaces, whereas others must share equipment with family members or deal with unstable internet connections.",
+        "Một số người học có thiết bị đáng tin cậy và chỗ học yên tĩnh, trong khi người khác phải dùng chung thiết bị hoặc đối mặt với kết nối không ổn định."
+      ],
+      [
+        "Educators should therefore evaluate whether a particular tool genuinely supports the learning objective rather than adopting it simply because it is new.",
+        "Vì vậy, nhà giáo dục nên đánh giá liệu công cụ có thực sự hỗ trợ mục tiêu học tập thay vì áp dụng chỉ vì nó mới."
+      ],
+      [
+        "A classroom discussion or a handwritten exercise may sometimes be more appropriate than an expensive digital application.",
+        "Thảo luận trên lớp hoặc bài viết tay đôi khi phù hợp hơn ứng dụng số đắt tiền."
+      ]
+    ],
+    [
+      [
+        "Students must also learn to assess the reliability of online information, recognise misleading claims and explain why they accept or reject a particular source.",
+        "Học sinh cũng phải học đánh giá độ tin cậy của thông tin trực tuyến, nhận ra tuyên bố gây hiểu lầm và giải thích vì sao chấp nhận hay bác bỏ nguồn nào đó."
+      ],
+      [
+        "These abilities are increasingly valuable in a world where information is abundant.",
+        "Những khả năng này ngày càng có giá trị trong thế giới tràn ngập thông tin."
+      ],
+      [
+        "Ultimately, the most effective approach is neither to reject technology nor to treat it as a universal solution.",
+        "Cuối cùng, cách hiệu quả nhất không phải bác bỏ công nghệ cũng không phải coi nó là giải pháp vạn năng."
+      ],
+      [
+        "By striking a balance between digital resources and traditional methods, schools can help students develop technical competence alongside creativity and critical thinking.",
+        "Bằng cách cân bằng tài nguyên số với phương pháp truyền thống, trường học có thể giúp học sinh phát triển năng lực kỹ thuật cùng óc sáng tạo và tư duy phản biện."
+      ],
+      [
+        "The quality of education should remain the central criterion whenever decisions about classroom technology are made.",
+        "Chất lượng giáo dục nên vẫn là tiêu chí trung tâm mỗi khi có quyết định về công nghệ trong lớp học."
+      ]
+    ]
+  ],
+  "vocab": [
+    [
+      "flexibility",
+      "/ˌfleksəˈbɪləti/",
+      "sự linh hoạt"
+    ],
+    [
+      "reliance",
+      "/rɪˈlaɪəns/",
+      "sự phụ thuộc"
+    ],
+    [
+      "undermine",
+      "/ˌʌndərˈmaɪn/",
+      "làm suy yếu"
+    ],
+    [
+      "competence",
+      "/ˈkɑːmpətəns/",
+      "năng lực"
+    ]
+  ],
+  "grammar": "Mệnh đề nhượng bộ: While/Although + S + V, S + V. Despite + N/V-ing. Mệnh đề phân từ: ensuring that… diễn tả kết quả hoặc bổ sung.",
+  "prompt": "Viết bài luận 150–220 từ: Công nghệ có cải thiện giáo dục không? Nêu hai mặt và quan điểm.",
+  "model": "Technology has become an essential part of education. On the one hand, online platforms provide flexible access to resources. For instance, students can review lessons at their own pace. On the other hand, excessive dependence on digital tools may discourage independent thinking. Although technology can support learning, it should not replace interaction with teachers. In conclusion, I believe that a balanced approach is the most effective way to improve education.",
+  "listen": "Digital tools have transformed the way students access information. While online platforms offer flexibility and personalised learning opportunities, excessive reliance on technology may undermine independent thinking. Educators therefore need to strike a balance between digital resources and traditional methods, ensuring that students develop both technical competence and critical thinking skills.",
+  "listenVi": "Công cụ kỹ thuật số đã thay đổi cách học sinh tiếp cận thông tin. Trong khi các nền tảng trực tuyến mang lại sự linh hoạt và cơ hội học tập cá nhân hóa, việc phụ thuộc quá mức vào công nghệ có thể làm suy yếu tư duy độc lập. Vì vậy, nhà giáo dục cần cân bằng giữa tài nguyên số và phương pháp truyền thống, bảo đảm học sinh phát triển cả năng lực kỹ thuật lẫn tư duy phản biện.",
+  "speaking": "Viết bài luận 150–220 từ: Công nghệ có cải thiện giáo dục không? Nêu hai mặt và quan điểm.",
+  "reading": [
+    [
+      "Despite ___ tired, she finished the work.",
+      [
+        "be",
+        "being",
+        "was",
+        "None of the above"
+      ],
+      1,
+      "Despite + V-ing/N."
+    ],
+    [
+      "The policy should ___ revised.",
+      [
+        "be",
+        "been",
+        "being",
+        "None of the above"
+      ],
+      0,
+      "Modal + be + V3."
+    ],
+    [
+      "Not only ___ he study, but he also works.",
+      [
+        "do",
+        "does",
+        "is",
+        "None of the above"
+      ],
+      1,
+      "Đảo ngữ với does."
+    ]
+  ],
+  "listening": [
+    [
+      "Despite ___ tired, she finished the work.",
+      [
+        "be",
+        "being",
+        "was",
+        "None of the above"
+      ],
+      1,
+      "Despite + V-ing/N."
+    ],
+    [
+      "The policy should ___ revised.",
+      [
+        "be",
+        "been",
+        "being",
+        "None of the above"
+      ],
+      0,
+      "Modal + be + V3."
+    ],
+    [
+      "Not only ___ he study, but he also works.",
+      [
+        "do",
+        "does",
+        "is",
+        "None of the above"
+      ],
+      1,
+      "Đảo ngữ với does."
+    ]
+  ],
+  "quiz": [
+    [
+      "Despite ___ tired, she finished the work.",
+      [
+        "be",
+        "being",
+        "was",
+        "None of the above"
+      ],
+      1,
+      "Despite + V-ing/N."
+    ],
+    [
+      "The policy should ___ revised.",
+      [
+        "be",
+        "been",
+        "being",
+        "None of the above"
+      ],
+      0,
+      "Modal + be + V3."
+    ],
+    [
+      "Not only ___ he study, but he also works.",
+      [
+        "do",
+        "does",
+        "is",
+        "None of the above"
+      ],
+      1,
+      "Đảo ngữ với does."
+    ],
+    [
+      "The new rule may ___ individual freedom.",
+      [
+        "undermine",
+        "undergo",
+        "undertake",
+        "None of the above"
+      ],
+      0,
+      "Undermine: làm suy yếu."
+    ],
+    [
+      "Had I known, I ___ helped.",
+      [
+        "would have",
+        "will have",
+        "would",
+        "None of the above"
+      ],
+      0,
+      "Đảo ngữ điều kiện loại 3."
+    ],
+    [
+      "___ the high cost, the project was approved.",
+      [
+        "Although",
+        "Despite",
+        "Whereas",
+        "None of the above"
+      ],
+      1,
+      "Despite + cụm danh từ."
+    ]
+  ],
+  "exams": [
+    {
+      "type": "vstep",
+      "title": "vstep schema example",
+      "questions": [
+        [
+          "Despite ___ tired, she finished the work.",
+          [
+            "be",
+            "being",
+            "was",
+            "None of the above"
+          ],
+          1,
+          "Despite + V-ing/N."
+        ],
+        [
+          "The policy should ___ revised.",
+          [
+            "be",
+            "been",
+            "being",
+            "None of the above"
+          ],
+          0,
+          "Modal + be + V3."
+        ],
+        [
+          "Not only ___ he study, but he also works.",
+          [
+            "do",
+            "does",
+            "is",
+            "None of the above"
+          ],
+          1,
+          "Đảo ngữ với does."
+        ],
+        [
+          "The new rule may ___ individual freedom.",
+          [
+            "undermine",
+            "undergo",
+            "undertake",
+            "None of the above"
+          ],
+          0,
+          "Undermine: làm suy yếu."
+        ]
+      ],
+      "writing": "Viết bài luận 150–220 từ: Công nghệ có cải thiện giáo dục không? Nêu hai mặt và quan điểm.",
+      "speaking": "Viết bài luận 150–220 từ: Công nghệ có cải thiện giáo dục không? Nêu hai mặt và quan điểm."
+    },
+    {
+      "type": "cambridge",
+      "title": "cambridge schema example",
+      "questions": [
+        [
+          "Despite ___ tired, she finished the work.",
+          [
+            "be",
+            "being",
+            "was",
+            "None of the above"
+          ],
+          1,
+          "Despite + V-ing/N."
+        ],
+        [
+          "The policy should ___ revised.",
+          [
+            "be",
+            "been",
+            "being",
+            "None of the above"
+          ],
+          0,
+          "Modal + be + V3."
+        ],
+        [
+          "Not only ___ he study, but he also works.",
+          [
+            "do",
+            "does",
+            "is",
+            "None of the above"
+          ],
+          1,
+          "Đảo ngữ với does."
+        ],
+        [
+          "The new rule may ___ individual freedom.",
+          [
+            "undermine",
+            "undergo",
+            "undertake",
+            "None of the above"
+          ],
+          0,
+          "Undermine: làm suy yếu."
+        ]
+      ],
+      "writing": "Viết bài luận 150–220 từ: Công nghệ có cải thiện giáo dục không? Nêu hai mặt và quan điểm.",
+      "speaking": "Viết bài luận 150–220 từ: Công nghệ có cải thiện giáo dục không? Nêu hai mặt và quan điểm."
+    }
+  ]
+}
